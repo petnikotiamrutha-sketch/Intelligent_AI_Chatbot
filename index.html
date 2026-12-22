@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intelligent AI Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="chat-container">
+
+        <div class="chat-header">
+            <div class="bot-icon">🤖</div>
+            <div>
+                <h2>Intelligent AI Chatbot</h2>
+                <p>Online Assistant | Ready to help</p>
+            </div>
+            <button class="clear-btn" onclick="clearChat()">
+                Clear
+            </button>
+        </div>
+
+        <div class="chat-body" id="chatBody">
+            <div class="message bot-message">
+                Hello! Welcome to AI Chatbot.
+                <br>
+                How can I help you today?
+            </div>
+        </div>
+
+        <div class="suggestions">
+            <button onclick="quickMessage('Hello')">Hello</button>
+            <button onclick="quickMessage('What is AI?')">What is AI?</button>
+            <button onclick="quickMessage('Tell me about Java')">Java</button>
+        </div>
+
+        <div class="chat-input">
+            <input
+                type="text"
+                id="userInput"
+                placeholder="Type your message here..."
+                onkeydown="if(event.key === 'Enter') sendMessage()"
+            >
+            <button onclick="sendMessage()">Send ➤</button>
+        </div>
+
+        <div class="footer">
+            Intelligent AI Chatbot Mini Project
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
